@@ -5,11 +5,11 @@
 <marquee><h5><font color="blue"><i>Hola A todos</i></font></h5></marquee>
 <hr>
 <br>
-<li type="disk">
+<ul type="disk">
 <li> 1</li>
-<li> 1</li>
-<li> 1</li>
-</li>
+<li> 2</li>
+<li> 3</li>
+</ul>
 </body>
 </html>
 
