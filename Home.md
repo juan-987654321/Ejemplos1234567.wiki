@@ -1,6 +1,6 @@
 <html>
 <body>
-<mrquee>Hola A todos</marquee>
+<mrquee># Hola A todos</marquee>
 </body>
 </center>
 
